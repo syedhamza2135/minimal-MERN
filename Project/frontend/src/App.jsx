@@ -1,21 +1,21 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { ChakraProvider } from "@chakra-ui/react";
-import { AuthProvider } from "./contexts/AuthProvider.jsx";
-import ProtectedRoute from "./components/auth/ProtectedRoute.jsx";
-import Layout from "./components/ui/Layout.jsx";
-import ErrorBoundary from "./components/ui/ErrorBoundary.jsx";
+import { AuthProvider } from "./contexts/AuthProvider";
+import ProtectedRoute from "./components/auth/ProtectedRoute";
+import Layout from "./components/ui/Layout";
+import ErrorBoundary from "./components/ui/ErrorBoundary";
 import { lazy, Suspense } from "react";
 
 // Lazy load page components for code splitting
-const Landing = lazy(() => import("./pages/Landing.jsx"));
-const Login = lazy(() => import("./pages/Login.jsx"));
-const Register = lazy(() => import("./pages/Register.jsx"));
-const Dashboard = lazy(() => import("./pages/Dashboard.jsx"));
-const WalletSearchPage = lazy(() => import("./pages/WalletSearch.jsx"));
-const History = lazy(() => import("./pages/History.jsx"));
-const Profile = lazy(() => import("./pages/Profile.jsx"));
-const AdminPanel = lazy(() => import("./pages/AdminPanel.jsx"));
+const Landing = lazy(() => import("./pages/Landing"));
+const Login = lazy(() => import("./pages/Login"));
+const Register = lazy(() => import("./pages/Register"));
+const Dashboard = lazy(() => import("./pages/Dashboard"));
+const WalletSearchPage = lazy(() => import("./pages/WalletSearch"));
+const History = lazy(() => import("./pages/History"));
+const Profile = lazy(() => import("./pages/Profile"));
+const AdminPanel = lazy(() => import("./pages/AdminPanel"));
 
 // Loading component
 const PageLoader = () => (
