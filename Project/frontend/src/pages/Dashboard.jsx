@@ -42,13 +42,10 @@ export default function Dashboard() {
   const { user } = useAuth();
   const { history, loading: historyLoading } = useHistory();
 
-  console.log('Dashboard user:', user);
-
   // Calculate dashboard stats
   const totalSearches = history.length;
   const recentSearches = history.slice(0, 5);
   const lastSearch = history[0];
-  const bgColor = useColorModeValue('gray.50', 'gray.800');
   const cardBg = useColorModeValue('white', 'gray.700');
 
   return (
