@@ -20,8 +20,7 @@ import {
   DrawerCloseButton,
   useDisclosure,
   Badge,
-  Avatar,
-  useColorModeValue,
+  Avatar
 } from '@chakra-ui/react';
 import {
   ChevronDown,
